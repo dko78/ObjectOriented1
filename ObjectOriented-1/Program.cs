@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using System.Web;
 
 namespace ObjectOriented_1
-{
+{ 
     internal class Program
     {
         static void Main(string[] args)

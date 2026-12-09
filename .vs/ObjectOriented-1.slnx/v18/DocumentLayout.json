@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C6913268-E222-4F58-A561-1972E9B7E001}|ObjectOriented-1\\ObjectOriented-1.csproj|c:\\users\\dkovacic3\\source\\repos\\objectoriented-1\\objectoriented-1\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6913268-E222-4F58-A561-1972E9B7E001}|ObjectOriented-1\\ObjectOriented-1.csproj|solutionrelative:objectoriented-1\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C6913268-E222-4F58-A561-1972E9B7E001}|ObjectOriented-1\\ObjectOriented-1.csproj|C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C6913268-E222-4F58-A561-1972E9B7E001}|ObjectOriented-1\\ObjectOriented-1.csproj|solutionrelative:ObjectOriented-1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -38,11 +42,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Customer.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\Customer.cs",
@@ -56,7 +60,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Post.cs",
+              "RelativeDocumentMoniker": "ObjectOriented-1\\Post.cs",
+              "ToolTip": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Post.cs",
+              "RelativeToolTip": "ObjectOriented-1\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T11:42:12.439Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Stopwatch.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Stopwatch.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\Stopwatch.cs",
@@ -65,11 +83,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T10:23:09.013Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Osoba.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Osoba.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\Osoba.cs",
@@ -82,7 +101,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Person.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Person.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\Person.cs",
@@ -95,7 +114,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Point.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Point.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\Point.cs",
@@ -108,13 +127,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Program.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\Program.cs",
               "ToolTip": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\Program.cs",
               "RelativeToolTip": "ObjectOriented-1\\Program.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAiwFwAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T14:32:04.077Z",
               "EditorCaption": "",
@@ -122,7 +141,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "HttpCookie.cs",
               "DocumentMoniker": "C:\\Users\\dkovacic3\\source\\repos\\ObjectOriented-1\\ObjectOriented-1\\HttpCookie.cs",
               "RelativeDocumentMoniker": "ObjectOriented-1\\HttpCookie.cs",
