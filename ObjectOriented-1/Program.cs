@@ -120,7 +120,26 @@ namespace ObjectOriented_1
                 return true;
             }
 
+
+
+            //vjezba 2
+            // Stvara novi Post objekt i poziva njegov konstruktor.
+            var post = new Post("Učim C#", "Moja prva StackOverflow objava.");
+
+            post.UpVote();   // Povećava broj glasova za 1.
+            post.UpVote();   // Povećava broj glasova za još 1.
+            post.UpVote();   // Povećava broj glasova za još 1.
+            post.DownVote(); // Smanjuje broj glasova za 1.
+
+            // Ispisuje propertyje objekta i trenutačni broj glasova.
+            Console.WriteLine($"Naslov: {post.Title}");
+            Console.WriteLine($"Opis: {post.Description}");
+            Console.WriteLine($"Kreirano: {post.CreatedAt}");
+            Console.WriteLine($"Glasovi: {post.Vote}");
+
         }
+
+       
 
         static void UsePoits()
         {
