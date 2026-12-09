@@ -1,0 +1,152 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Web;
+
+namespace ObjectOriented_1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        { 
+               // var person = Person.Parse("John");
+                //person.Name = "Test";
+               // person.Introduce("Dalibor");
+
+
+                Customer customer = new Customer(1, "Dabac");
+            
+                customer.Orders.Add(new Order());//reference type
+                customer.Orders.Add(new Order());//reference type
+
+                Console.WriteLine("Count orders of customer {0}", customer.Orders.Count);
+
+                Console.WriteLine(customer.Id);
+                Console.WriteLine(customer.Name);
+
+            //var person = new Person();
+            //person.Birthdate = new DateTime(1982,1,1);
+            //Console.WriteLine(person.Age);
+            var person = new Person(new DateTime(1982, 1, 1));
+            Console.WriteLine(person.Age);
+
+            var osoba = new Osoba(new DateTime(2000, 12, 9));
+            osoba.Name = "Dalibor";
+
+            Console.WriteLine("Drugi primjer klase Osoba Ime:{0}", osoba.Name);
+            Console.WriteLine("Drugi primjer klase Osoba rođendan:{0}",osoba.Birthdate);
+            Console.WriteLine("Drugi primjer klase Osoba godine:{0}", osoba.Age);
+
+            //indexers
+            var list = new List<int>();
+            //list[0] = 1;
+            //var cookie = new HttpCookie();
+            //cookie.Expire = DateTime.Today.AddDays(5);
+
+            //cookie["name"] = "Mosh";
+            //cookie.SetItem("name", "Mosh");
+
+            //var name = cookie["name"];
+            //var name = cookie.GetItem("name");
+            // indexer u kalsi se moze ovako definirati
+            //    public string this[string key]
+            //{
+            //    get { return GetItem(key); }
+            //    set { SetItem(key, value); }
+            //}
+
+            var cookie = new HttpCookie();
+            cookie["name"] = "Dalibor";
+            Console.WriteLine(cookie["name"]);
+
+            //vjezbe
+            //1
+            var stopwatch = new Stopwatch();
+
+            stopwatch.Start();                    // Pokreće mjerenje
+            System.Threading.Thread.Sleep(1000); // Simulira posao od jedne sekunde
+            stopwatch.Stop();                     // Zaustavlja mjerenje
+
+            Console.WriteLine($"Izmjereno trajanje: {stopwatch.Duration.TotalSeconds:F2} sekundi");
+            //prim 2
+            var brojevi = new List<int>();
+            var primBrojevi = new List<int>();
+        
+
+            stopwatch.Start();
+
+            for (int i = 1; i <= 100; i++)
+            {
+                brojevi.Add(i);
+            }
+
+            foreach (int broj in brojevi)
+            {
+                if (JePrim(broj))
+                {
+                    primBrojevi.Add(broj);
+                }
+            }
+
+            stopwatch.Stop();
+
+            Console.WriteLine("Prim brojevi od 1 do 100:");
+
+            foreach (int broj in primBrojevi)
+            {
+                Console.Write($"{broj} ");
+            }
+
+            Console.WriteLine();
+            Console.WriteLine($"Trajanje: {stopwatch.Duration.TotalMilliseconds:F3} ms");
+
+            bool JePrim(int broj)
+            {
+                if (broj < 2)
+                {
+                    return false;
+                }
+
+                for (int djelitelj = 2; djelitelj * djelitelj <= broj; djelitelj++)
+                {
+                    if (broj % djelitelj == 0)
+                    {
+                        return false;
+                    }
+                }
+
+                return true;
+            }
+
+        }
+
+        static void UsePoits()
+        {
+            try
+            {
+                Point point = new Point(0, 0);
+                point.Move(new Point(40, 60));
+                Console.WriteLine("Point is at {0}, {1}", point.X, point.Y);
+
+                point.Move(100, 200);
+                Console.WriteLine("Point is at {0}, {1}", point.X, point.Y);
+            }
+            catch (Exception)
+            {
+
+                Console.WriteLine("Neočekivana pogreška!");
+            }
+        
+        }
+
+        static void UseParams()
+        {
+            Calculator calc = new Calculator();
+            Console.WriteLine(calc.Add(1, 2));
+            Console.WriteLine(calc.Add(1, 2, 3, 4));//zato koristiš param kayword
+            Console.WriteLine(calc.Add(new int[] { 1, 2 }));//možeš i array
+        }
+    }
+}

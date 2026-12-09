@@ -1,0 +1,7 @@
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\bin\Debug\ObjectOriented-1.exe.config
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\bin\Debug\ObjectOriented-1.exe
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\bin\Debug\ObjectOriented-1.pdb
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\obj\Debug\ObjectOriented-1.csproj.AssemblyReference.cache
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\obj\Debug\ObjectOriented-1.csproj.CoreCompileInputs.cache
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\obj\Debug\ObjectOriented-1.exe
+C:\Users\dkovacic3\source\repos\ObjectOriented-1\ObjectOriented-1\obj\Debug\ObjectOriented-1.pdb
