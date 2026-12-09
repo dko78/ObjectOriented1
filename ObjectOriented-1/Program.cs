@@ -70,7 +70,7 @@ namespace ObjectOriented_1
             stopwatch.Stop();                     // Zaustavlja mjerenje
 
             Console.WriteLine($"Izmjereno trajanje: {stopwatch.Duration.TotalSeconds:F2} sekundi");
-            //prim 2
+            //primjer 2
             var brojevi = new List<int>();
             var primBrojevi = new List<int>();
         
