@@ -25,7 +25,7 @@ namespace ObjectOriented_1
 
                 Console.WriteLine(customer.Id);
                 Console.WriteLine(customer.Name);
-
+          //privat
             //var person = new Person();
             //person.Birthdate = new DateTime(1982,1,1);
             //Console.WriteLine(person.Age);
