@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6913268-E222-4F58-A561-1972E9B7E001}|ObjectOriented-1\\ObjectOriented-1.csproj|C:\\Users\\PC\\source\\repos\\objectoriented-1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6913268-E222-4F58-A561-1972E9B7E001}|ObjectOriented-1\\ObjectOriented-1.csproj|solutionrelative:objectoriented-1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\ObjectOriented-1\\Program.cs",
+              "RelativeDocumentMoniker": "ObjectOriented-1\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\ObjectOriented-1\\Program.cs",
+              "RelativeToolTip": "ObjectOriented-1\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:39:51.49Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

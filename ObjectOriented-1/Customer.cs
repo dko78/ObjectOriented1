@@ -14,7 +14,7 @@ namespace ObjectOriented_1
         //constructor, ctor tab
      
         public Customer(int id)
-            //:this()//kad se pozove kontruktor prvo se pozove kontruktor bez parametara
+            //:this()//kad se pozove kontruktor prvo se pozove kontruktor bez parametara.
         {
             this.Id = id;   
         }

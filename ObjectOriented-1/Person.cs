@@ -25,14 +25,14 @@ namespace ObjectOriented_1
         //    set { _birthdate = value; }
         //}
 
-        //ali najbolje preko autoimplemented propertya
+        //ali najbolje preko autoimplemented propertya prop
 
         //public DateTime Birthdate { get; set; }//interno napravi compiler private field
 
         public string Name { get; set; }//prop code snipet, on pozadinski napravi privte field
         public string Username { get; set; }
         public DateTime Birthdate { get; private set; }// auto implemented property
-
+        
         public Person(DateTime birthdate)//constructor
         {
             Birthdate = birthdate;
