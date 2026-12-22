@@ -4,19 +4,45 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Web;
+using ObjectOriented_1.OopAssociation;
+using ObjectOriented_1.taskInheritance;
+using ObjectOriented_1.taskPolimorfism;
 
 namespace ObjectOriented_1
 { 
-    internal class Program
+    internal partial class Program
     {
         static void Main(string[] args)
-        { 
-               // var person = Person.Parse("John");
-                //person.Name = "Test";
-               // person.Introduce("Dalibor");
+        {
+            // DbCommand koristi DbConnection apstrakciju; ponašanje Open/Close
+            // bira se prema tipu veze koji predamo (polimorfizam).
+            var sqlCommand = new DbCommand(
+                new SqlConnection("SQL connection string"),
+                "SELECT * FROM Customers");
+            sqlCommand.Execute();
+
+            var oracleCommand = new DbCommand(
+                new OracleConnection("Oracle connection string"),
+                "SELECT * FROM Customers");
+            oracleCommand.Execute();
+
+            // var person = Person.Parse("John");
+            //person.Name = "Test";
+            // person.Introduce("Dalibor");
+            var text = new Text();
+            text.With = 100;
+            text.Copy();
+
+            var dbmigrator = new DBMigrator(new Logger());//umjesto preko varijable moze i ovako
+
+            var logger = new Logger();
+            var installer = new Installer(logger);//preko varijable
 
 
-                Customer customer = new Customer(1, "Dabac");
+            dbmigrator.Migrate();
+            installer.Install();
+
+            Customer customer = new Customer(1, "Dabac");
             
                 customer.Orders.Add(new Order());//reference type
                 customer.Orders.Add(new Order());//reference type
